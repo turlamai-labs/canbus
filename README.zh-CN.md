@@ -44,6 +44,6 @@ macOS 与 Windows 跑编解码套件)与物理适配器验证,后者在
 [MIT](LICENSE)
 
 [SocketCAN]: https://docs.kernel.org/networking/can.html
-[S2S]: https://github.com/turlamai/s2s/blob/main/binding/can.rkt
-[Flashpilot]: https://github.com/turlamai/flashpilot/blob/main/racket/flashpilot/diagnostics/transport/socketcan.rkt
-[实现 issue]: https://github.com/turlamai/canbus/issues/1
+[S2S]: https://github.com/turlamai-labs/s2s/blob/main/binding/can.rkt
+[Flashpilot]: https://github.com/turlamai-labs/flashpilot/blob/main/racket/flashpilot/diagnostics/transport/socketcan.rkt
+[实现 issue]: https://github.com/turlamai-labs/canbus/issues/1
